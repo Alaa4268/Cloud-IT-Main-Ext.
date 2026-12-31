@@ -1,0 +1,275 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="CompInfo_Name">
+          <DataField>CompInfo_Name</DataField>
+        </Field>
+        <Field Name="CompInfo_Picture">
+          <DataField>CompInfo_Picture</DataField>
+        </Field>
+        <Field Name="No_PayReq">
+          <DataField>No_PayReq</DataField>
+        </Field>
+        <Field Name="PaymentDate_PayReq">
+          <DataField>PaymentDate_PayReq</DataField>
+        </Field>
+        <Field Name="VendorNo_PayReq">
+          <DataField>VendorNo_PayReq</DataField>
+        </Field>
+        <Field Name="VendorName_PayReq">
+          <DataField>VendorName_PayReq</DataField>
+        </Field>
+        <Field Name="CurrencyCode_PayReq">
+          <DataField>CurrencyCode_PayReq</DataField>
+        </Field>
+        <Field Name="Posted_PayReq">
+          <DataField>Posted_PayReq</DataField>
+        </Field>
+        <Field Name="Reversed_PayReq">
+          <DataField>Reversed_PayReq</DataField>
+        </Field>
+        <Field Name="ShortcutDimension1Code_PayReq">
+          <DataField>ShortcutDimension1Code_PayReq</DataField>
+        </Field>
+        <Field Name="ShortcutDimension2Code_PayReq">
+          <DataField>ShortcutDimension2Code_PayReq</DataField>
+        </Field>
+        <Field Name="ProjectNo_PayReq">
+          <DataField>ProjectNo_PayReq</DataField>
+        </Field>
+        <Field Name="PurchOrderNo_PayReq">
+          <DataField>PurchOrderNo_PayReq</DataField>
+        </Field>
+        <Field Name="UnpostedAppliedAmount_PayReq">
+          <DataField>UnpostedAppliedAmount_PayReq</DataField>
+        </Field>
+        <Field Name="UnpostedAppliedAmount_PayReqFormat">
+          <DataField>UnpostedAppliedAmount_PayReqFormat</DataField>
+        </Field>
+        <Field Name="Status_PayReq">
+          <DataField>Status_PayReq</DataField>
+        </Field>
+        <Field Name="TotalAmountLCY_PayReq">
+          <DataField>TotalAmountLCY_PayReq</DataField>
+        </Field>
+        <Field Name="TotalAmountLCY_PayReqFormat">
+          <DataField>TotalAmountLCY_PayReqFormat</DataField>
+        </Field>
+        <Field Name="Payment_Reason">
+          <DataField>Payment_Reason</DataField>
+        </Field>
+        <Field Name="ProjectName">
+          <DataField>ProjectName</DataField>
+        </Field>
+        <Field Name="VendPhoneNo">
+          <DataField>VendPhoneNo</DataField>
+        </Field>
+        <Field Name="VendMobileNo">
+          <DataField>VendMobileNo</DataField>
+        </Field>
+        <Field Name="VendAddress">
+          <DataField>VendAddress</DataField>
+        </Field>
+        <Field Name="CurrencyCode">
+          <DataField>CurrencyCode</DataField>
+        </Field>
+        <Field Name="PrepareBy">
+          <DataField>PrepareBy</DataField>
+        </Field>
+        <Field Name="OrigPOAmt">
+          <DataField>OrigPOAmt</DataField>
+        </Field>
+        <Field Name="OrigPOAmtFormat">
+          <DataField>OrigPOAmtFormat</DataField>
+        </Field>
+        <Field Name="VatPer">
+          <DataField>VatPer</DataField>
+        </Field>
+        <Field Name="VatPerFormat">
+          <DataField>VatPerFormat</DataField>
+        </Field>
+        <Field Name="AmtPrevPaidIncVat">
+          <DataField>AmtPrevPaidIncVat</DataField>
+        </Field>
+        <Field Name="AmtPrevPaidIncVatFormat">
+          <DataField>AmtPrevPaidIncVatFormat</DataField>
+        </Field>
+        <Field Name="AmtTxtWord">
+          <DataField>AmtTxtWord</DataField>
+        </Field>
+        <Field Name="AmtTxtCurr">
+          <DataField>AmtTxtCurr</DataField>
+        </Field>
+        <Field Name="AmttoApply">
+          <DataField>AmttoApply</DataField>
+        </Field>
+        <Field Name="AmttoApplyFormat">
+          <DataField>AmttoApplyFormat</DataField>
+        </Field>
+        <Field Name="Cnt">
+          <DataField>Cnt</DataField>
+        </Field>
+        <Field Name="Payment_Type">
+          <DataField>Payment_Type</DataField>
+        </Field>
+        <Field Name="Account_Type">
+          <DataField>Account_Type</DataField>
+        </Field>
+        <Field Name="Account_No_">
+          <DataField>Account_No_</DataField>
+        </Field>
+        <Field Name="Account_Description">
+          <DataField>Account_Description</DataField>
+        </Field>
+        <Field Name="Currency_Code">
+          <DataField>Currency_Code</DataField>
+        </Field>
+        <Field Name="Amount">
+          <DataField>Amount</DataField>
+        </Field>
+        <Field Name="AmountFormat">
+          <DataField>AmountFormat</DataField>
+        </Field>
+        <Field Name="Amount_LCY_">
+          <DataField>Amount_LCY_</DataField>
+        </Field>
+        <Field Name="Amount_LCY_Format">
+          <DataField>Amount_LCY_Format</DataField>
+        </Field>
+        <Field Name="Shortcut_Dimension_1_Code">
+          <DataField>Shortcut_Dimension_1_Code</DataField>
+        </Field>
+        <Field Name="Shortcut_Dimension_2_Code">
+          <DataField>Shortcut_Dimension_2_Code</DataField>
+        </Field>
+        <Field Name="LineNo_POPay">
+          <DataField>LineNo_POPay</DataField>
+        </Field>
+        <Field Name="Payment_No_">
+          <DataField>Payment_No_</DataField>
+        </Field>
+        <Field Name="PaymentType_POPay">
+          <DataField>PaymentType_POPay</DataField>
+        </Field>
+        <Field Name="PaymentPostingDate_POPay">
+          <DataField>PaymentPostingDate_POPay</DataField>
+        </Field>
+        <Field Name="Percentage_POPay">
+          <DataField>Percentage_POPay</DataField>
+        </Field>
+        <Field Name="Percentage_POPayFormat">
+          <DataField>Percentage_POPayFormat</DataField>
+        </Field>
+        <Field Name="PaymentTerm_POPay">
+          <DataField>PaymentTerm_POPay</DataField>
+        </Field>
+        <Field Name="CurrCode_POPay">
+          <DataField>CurrCode_POPay</DataField>
+        </Field>
+        <Field Name="Amount_POPay">
+          <DataField>Amount_POPay</DataField>
+        </Field>
+        <Field Name="Amount_POPayFormat">
+          <DataField>Amount_POPayFormat</DataField>
+        </Field>
+        <Field Name="AmountLCY_POPay">
+          <DataField>AmountLCY_POPay</DataField>
+        </Field>
+        <Field Name="AmountLCY_POPayFormat">
+          <DataField>AmountLCY_POPayFormat</DataField>
+        </Field>
+        <Field Name="AmountToApply_POPay">
+          <DataField>AmountToApply_POPay</DataField>
+        </Field>
+        <Field Name="AmountToApply_POPayFormat">
+          <DataField>AmountToApply_POPayFormat</DataField>
+        </Field>
+        <Field Name="Remaining_POPay">
+          <DataField>Remaining_POPay</DataField>
+        </Field>
+        <Field Name="Remaining_POPayFormat">
+          <DataField>Remaining_POPayFormat</DataField>
+        </Field>
+        <Field Name="Paid_POPay">
+          <DataField>Paid_POPay</DataField>
+        </Field>
+        <Field Name="PartiallyPaid_POPay">
+          <DataField>PartiallyPaid_POPay</DataField>
+        </Field>
+        <Field Name="Reversed_POPay">
+          <DataField>Reversed_POPay</DataField>
+        </Field>
+        <Field Name="Original_Payment">
+          <DataField>Original_Payment</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>
